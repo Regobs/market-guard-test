@@ -1,0 +1,8 @@
+# b9490416-c0cc-49ec-a2cf-bed2a269c638
+# Written by market-infra-management (lambda-market-provision).
+# Deleting this file deprovisions the market.
+configMap:
+  data:
+    RESOURCE_ID: "b9490416-c0cc-49ec-a2cf-bed2a269c638"
+image:
+  tag: evil
