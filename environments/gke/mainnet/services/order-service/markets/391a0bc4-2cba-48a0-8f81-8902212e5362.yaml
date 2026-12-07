@@ -4,3 +4,11 @@
 configMap:
   data:
     RESOURCE_ID: "391a0bc4-2cba-48a0-8f81-8902212e5362"
+
+# Overrides the shared defaults — from the provisioning payload.
+resources:
+  requests:
+    cpu: 500m
+    memory: 1024Mi
+  limits:
+    memory: 1024Mi
