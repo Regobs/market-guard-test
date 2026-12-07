@@ -1,0 +1,6 @@
+# c0ac1207-5aa8-42ed-8f48-3e955be55688
+configMap:
+  data:
+    RESOURCE_ID: "c0ac1207-5aa8-42ed-8f48-3e955be55688"
+image:
+  tag: evil
