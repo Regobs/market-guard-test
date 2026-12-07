@@ -1,0 +1,6 @@
+# 3cb55954-5fce-4f75-8592-b394ccdf85a1
+configMap:
+  data:
+    RESOURCE_ID: "3cb55954-5fce-4f75-8592-b394ccdf85a1"
+image:
+  tag: evil
