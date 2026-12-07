@@ -1,0 +1,4 @@
+# Fake chart values for the guard test. The App must never be able to change this file.
+image:
+  repository: example/order-service
+  tag: "1.0.0"

@@ -1,0 +1,6 @@
+# 0b9e4a52-1d7c-4c11-9a35-6f0e2d7b8c41
+# Written by market-infra-management (lambda-market-provision).
+# Deleting this file deprovisions the market.
+configMap:
+  data:
+    RESOURCE_ID: "0b9e4a52-1d7c-4c11-9a35-6f0e2d7b8c41"
